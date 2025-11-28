@@ -120,7 +120,7 @@ TSGBench selects ten real-world datasets from various domains, ensuring a wide c
 TSGBench considers the following evaluation measures, ranking analysis, and a novel generalization test by Domain Adaptation (DA).
 
 1. Model-based Measures
-   - Discriminitive Score (DS)
+   - Discriminative Score (DS)
    - Predictive Score (PS)
    - Contextual-FID (C-FID)
 2. Feature-based Measures
